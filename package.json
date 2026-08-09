@@ -1,0 +1,19 @@
+{
+  "name": "com.kendarte.euclid-war-systems",
+  "version": "1.0.0",
+  "displayName": "Euclid War Inventory and Weapons",
+  "description": "Modular classic inventory menu and configurable weapon systems for Euclid War.",
+  "unity": "2021.3",
+  "dependencies": {
+    "com.unity.ugui": "1.0.0"
+  },
+  "keywords": [
+    "inventory",
+    "weapons",
+    "survival",
+    "menu"
+  ],
+  "author": {
+    "name": "Kendall Angulo Jhonson"
+  }
+}
