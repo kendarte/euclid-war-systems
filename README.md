@@ -8,7 +8,7 @@ The [Euclid Wars case study](https://kendarte.github.io/projects/euclid-wars/) d
 
 This repository is a separate companion implementation for classic inventory and first-person weapon mechanics. It extends the project's technical direction, but it is not presented as the source code powering the footage in the vertical-slice case study.
 
-The project and this companion package were developed independently by Kendall Angulo Jhonson.
+Euclid Wars was developed independently by Kendall Angulo Jhonson. This companion package is maintained as a separate portfolio code sample.
 
 ## Requirements
 
