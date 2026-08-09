@@ -2,6 +2,14 @@
 
 A modular Unity package containing a limited-slot inventory menu inspired by classic survival games and a configurable first-person weapon pipeline.
 
+## Relationship to the portfolio case study
+
+The [Euclid Wars case study](https://kendarte.github.io/projects/euclid-wars/) documents a playable first-person narrative vertical slice: exploration, environmental feedback, dialogue choices, objective UI, and progression.
+
+This repository is a separate companion implementation for classic inventory and first-person weapon mechanics. It extends the project's technical direction, but it is not presented as the source code powering the footage in the vertical-slice case study.
+
+The project and this companion package were developed independently by Kendall Angulo Jhonson.
+
 ## Requirements
 
 - Unity 2021.3 or newer
@@ -129,3 +137,8 @@ The snapshot stores item IDs, quantities, loaded ammunition, and the equipped sl
 - Subscribe to the exposed UnityEvents for animation, sound, camera, UI, and VFX responses.
 
 Additional design notes are available in [`Documentation~/architecture.md`](Documentation~/architecture.md).
+
+## Project links
+
+- [Euclid Wars case study](https://kendarte.github.io/projects/euclid-wars/)
+- [Kendall Angulo Jhonson — portfolio](https://kendarte.github.io/)
